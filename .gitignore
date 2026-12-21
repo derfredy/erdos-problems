@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Vendor data (re-clonable from github.com/teorth/erdosproblems) — never versioned
+data/
+
+# Local scratch / env
+.env
+.DS_Store
+*.log
