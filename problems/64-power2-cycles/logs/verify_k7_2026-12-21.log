@@ -1,0 +1,29 @@
+=== START witnesses_k7_sextet/witness_k7_S313_cubic_H7_n18513950.json 18:58:23
+=== k=7 Sextet Witness Verification: witness_k7_S313_cubic_H7_n18513950.json ===
+Base S(313): g_in_psl=0, d_borel=13, |H_B|=4069, K=314, n_base=1277666, m_base=1916499
+Orbits: H_7=20, H_8*=0, H_15=294
+Expanded Graph: n_exp=18513950, m_exp=27770925, deg_hist={3: 18513950}, connected=True
+Canonical Edge Stream: bytes=466543320, sha256=CD0D1607F413F3C21E4DCD8FF09563CC5BFB03C32B1EC61E01B232F5E5B4DF09
+Stage 1-2: gadgets H_7/H_8*/H_15 cycle-free for {4,8,16,32,64,128}, exact 3-port cut verified
+Stage 3: girth=30, templates=5304, checked_cycles=1665456, min_exp_by_L={32: 133, 30: 129}, min_exp=129 (>128 PASS)
+Stage 4: Bipartite (no L=33) + dist>=5 across 20 orbits: L>=34 => 4L-floor(L/5) >= 130 > 128
+Direct C_{4,8,16} check: 0 cycles across 4550 orbit-representative starts (PASS)
+Tamper Test: orbit=10 (0->1), tampered_min_exp=127, rejected_loudly=True, explicit_128_cycle_orbit_flip_v0..7=[577800, 577804, 577802, 577812, 577798, 244142, 244144, 244143], explicit_128_cycle_single_vtx_flip_v0..7=[577800, 577804, 577802, 577812, 577798, 244142, 244144, 244143] (PASS)
+Timings (s): group=1.82, stream=24.27, stage3_4=21.24, direct_4_8_16=1.30, tamper=1.86, total=50.49
+RESULT: ALL CHECKS PASSED
+=== EXIT 0 witnesses_k7_sextet/witness_k7_S313_cubic_H7_n18513950.json 18:59:14
+=== START witnesses_k7_sextet/witness_k7_S313_mindeg3_H8star_n18509881.json 18:59:14
+=== k=7 Sextet Witness Verification: witness_k7_S313_mindeg3_H8star_n18509881.json ===
+Base S(313): g_in_psl=0, d_borel=13, |H_B|=4069, K=314, n_base=1277666, m_base=1916499
+Orbits: H_7=0, H_8*=23, H_15=291
+Expanded Graph: n_exp=18509881, m_exp=27811615, deg_hist={3: 18416294, 4: 93587}, connected=True
+Canonical Edge Stream: bytes=467222843, sha256=72641B5CD325A338686BDC57CDA0A60E1200024208CEE01081D540B0C323B03C
+Stage 1-2: gadgets H_7/H_8*/H_15 cycle-free for {4,8,16,32,64,128}, exact 3-port cut verified
+Stage 3: girth=30, templates=5304, checked_cycles=1665456, min_exp_by_L={32: 131, 30: 129}, min_exp=129 (>128 PASS)
+Stage 4: Bipartite (no L=33) + dist>=5 across 23 orbits: L>=34 => 4L-floor(L/5) >= 130 > 128
+Direct C_{4,8,16} check: 0 cycles across 4549 orbit-representative starts (PASS)
+Tamper Test: orbit=94 (1->2), tampered_min_exp=127, rejected_loudly=True, explicit_128_cycle_orbit_flip_v0..7=[5509426, 5509435, 5509439, 5509427, 2815748, 2815762, 2815754, 2815750], explicit_128_cycle_single_vtx_flip_v0..7=[5509426, 5509435, 5509439, 5509427, 2815748, 2815762, 2815754, 2815750] (PASS)
+Timings (s): group=2.06, stream=24.76, stage3_4=20.33, direct_4_8_16=1.21, tamper=0.10, total=48.47
+RESULT: ALL CHECKS PASSED
+=== EXIT 0 witnesses_k7_sextet/witness_k7_S313_mindeg3_H8star_n18509881.json 19:00:02
+ALL_DONE

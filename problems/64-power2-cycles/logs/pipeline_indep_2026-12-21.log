@@ -1,0 +1,117 @@
+++ date -u +%H:%M:%S
++ echo START 19:06:11
+START 19:06:11
++ python3 -B scripts/k7_sextet_verify.py witnesses_k7_sextet/witness_k7_S313_cubic_H7_n18513950.json --write-edges S313_cubic_H7.edges
+=== k=7 Sextet Witness Verification: witness_k7_S313_cubic_H7_n18513950.json ===
+Base S(313): g_in_psl=0, d_borel=13, |H_B|=4069, K=314, n_base=1277666, m_base=1916499
+Orbits: H_7=20, H_8*=0, H_15=294
+Expanded Graph: n_exp=18513950, m_exp=27770925, deg_hist={3: 18513950}, connected=True
+Canonical Edge Stream: bytes=466543320, sha256=CD0D1607F413F3C21E4DCD8FF09563CC5BFB03C32B1EC61E01B232F5E5B4DF09
+Stage 1-2: gadgets H_7/H_8*/H_15 cycle-free for {4,8,16,32,64,128}, exact 3-port cut verified
+Stage 3: girth=30, templates=5304, checked_cycles=1665456, min_exp_by_L={32: 133, 30: 129}, min_exp=129 (>128 PASS)
+Stage 4: Bipartite (no L=33) + dist>=5 across 20 orbits: L>=34 => 4L-floor(L/5) >= 130 > 128
+Direct C_{4,8,16} check: 0 cycles across 4550 orbit-representative starts (PASS)
+Timings (s): group=1.97, stream=23.44, stage3_4=20.40, direct_4_8_16=1.25, tamper=0.00, total=47.06
+RESULT: ALL CHECKS PASSED
++ echo EXPORT1_EXIT 0
+EXPORT1_EXIT 0
++ python3 -B scripts/k7_sextet_verify.py witnesses_k7_sextet/witness_k7_S313_mindeg3_H8star_n18509881.json --write-edges S313_mindeg3_H8star.edges
+=== k=7 Sextet Witness Verification: witness_k7_S313_mindeg3_H8star_n18509881.json ===
+Base S(313): g_in_psl=0, d_borel=13, |H_B|=4069, K=314, n_base=1277666, m_base=1916499
+Orbits: H_7=0, H_8*=23, H_15=291
+Expanded Graph: n_exp=18509881, m_exp=27811615, deg_hist={3: 18416294, 4: 93587}, connected=True
+Canonical Edge Stream: bytes=467222843, sha256=72641B5CD325A338686BDC57CDA0A60E1200024208CEE01081D540B0C323B03C
+Stage 1-2: gadgets H_7/H_8*/H_15 cycle-free for {4,8,16,32,64,128}, exact 3-port cut verified
+Stage 3: girth=30, templates=5304, checked_cycles=1665456, min_exp_by_L={32: 131, 30: 129}, min_exp=129 (>128 PASS)
+Stage 4: Bipartite (no L=33) + dist>=5 across 23 orbits: L>=34 => 4L-floor(L/5) >= 130 > 128
+Direct C_{4,8,16} check: 0 cycles across 4549 orbit-representative starts (PASS)
+Timings (s): group=1.97, stream=24.50, stage3_4=21.20, direct_4_8_16=1.33, tamper=0.00, total=49.01
+RESULT: ALL CHECKS PASSED
++ echo EXPORT2_EXIT 0
+EXPORT2_EXIT 0
++ ls -la S313_cubic_H7.edges S313_mindeg3_H8star.edges
+-rw-r--r-- 1 mathminer mathminer 466543320 Dec 21 19:06 S313_cubic_H7.edges
+-rw-r--r-- 1 mathminer mathminer 467222843 Dec 21 19:07 S313_mindeg3_H8star.edges
++ sha256sum S313_cubic_H7.edges S313_mindeg3_H8star.edges
+cd0d1607f413f3c21e4dcd8ff09563cc5bfb03c32b1ec61e01b232f5e5b4df09  S313_cubic_H7.edges
+72641b5cd325a338686bdc57cda0a60e1200024208cee01081d540b0c323b03c  S313_mindeg3_H8star.edges
++ ./verify_indep_static S313_cubic_H7.edges --threads 16 --tamper-test
+==========================================================================
+CLEAN-ROOM INDEPENDENT BFS / QUOTIENT VERIFIER (Erdos Problem 64, v7)
+Input Edge List: S313_cubic_H7.edges | OpenMP Threads: 16
+Method: Raw edge-list SHA-256 + blind edge-girth block discovery +
+        per-block exact DFS + ALL-VERTEX zero-symmetry quotient BFS/cycles
+==========================================================================
+[Stage 1] Loaded raw edge list in 2.61s
+          n_exp = 18513950 | m_exp = 27770925 | bytes = 466543320
+          SHA-256 = CD0D1607F413F3C21E4DCD8FF09563CC5BFB03C32B1EC61E01B232F5E5B4DF09
+[Stage 2] Degree & connectivity check PASS in 1.44s | connected=true | deg_hist={3: 18513950}
+[Stage 3] Blind edge-girth BFS (cap 16) finished in 0.26s
+          Exact global BFS girth of G_exp = 3 | cut (inter-block) edges = 1916499
+[Stage 4] Blind block decomposition & exact per-block DFS PASS in 1.20s
+          Discovered quotient blocks N_Q = 1277666 (every block verified 3-port cut on 3 distinct ports)
+          Block sizes: {7-vtx: 81380, 15-vtx: 1196286}
+          Internal simple cycle lengths across all blocks: {3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15} (ZERO hits in {4, 8, 16, 32, 64, 128})
+[Stage 5] Quotient Q structure PASS in 0.03s | connected=true | 3-regular=true | bipartite=true (no odd cycles)
+          Small blocks (floor=3): 81380 | exact min pairwise distance in Q >= 5 (0 pairs at distance <= 4)
+          Tail bound (L >= 34): expanded length >= 130 > 128 (UNCONDITIONAL PASS)
+[Stage 6] Exhaustive ALL-VERTEX (1277666/1277666) zero-symmetry BFS + cycle search finished in 492.89s
+          Exact quotient BFS girth g(Q) = 30
+          Global simple 30-cycles in Q  = 45995976 | min expanded length = 129
+          Global simple 32-cycles in Q  = 168651912 | min expanded length = 133
+          Total simple cycles L <= 32   = 214647888
+          Shortest inter-block cycle in G_exp = 129 (> 128)
+          Shortest cycle lengths in {4, 8, 16, 32, 64, 128}: NONE (0 hits)
+[Stage 7] Running Hostile Tamper Controls directly on loaded G_exp...
+[TAMPER-1 PASS] Single-block port flip on block 48347 (ports 2<->0; 1 of 1277666 blocks mutated, symmetry broken):
+                CAUGHT forbidden C_128! Quotient L=30, expanded interval=[128, 434].
+                Edge-verified 128-cycle in tampered G_exp (first 10 vertices): [53821, 53833, 53829, 53820, 114855, 114864, 114868, 114856, 269257, 269261, ...]
+[TAMPER-2 PASS] Internal degree-preserving 2-switch on block 0 ((0,9),(2,5) -> (0,2),(9,5)):
+                CAUGHT forbidden internal C_4 in block 0 (rejected immediately).
+          Hostile tamper controls PASS (2/2 caught) in 1.53s
+==========================================================================
+VERDICT: ALL INDEPENDENT CHECKS PASSED in 499.97s (0 cycles in {4,8,16,32,64,128})
+==========================================================================
++ echo CHECK1_EXIT 0
+CHECK1_EXIT 0
++ ./verify_indep_static S313_mindeg3_H8star.edges --threads 16 --tamper-test
+==========================================================================
+CLEAN-ROOM INDEPENDENT BFS / QUOTIENT VERIFIER (Erdos Problem 64, v7)
+Input Edge List: S313_mindeg3_H8star.edges | OpenMP Threads: 16
+Method: Raw edge-list SHA-256 + blind edge-girth block discovery +
+        per-block exact DFS + ALL-VERTEX zero-symmetry quotient BFS/cycles
+==========================================================================
+[Stage 1] Loaded raw edge list in 2.58s
+          n_exp = 18509881 | m_exp = 27811615 | bytes = 467222843
+          SHA-256 = 72641B5CD325A338686BDC57CDA0A60E1200024208CEE01081D540B0C323B03C
+[Stage 2] Degree & connectivity check PASS in 1.69s | connected=true | deg_hist={3: 18416294, 4: 93587}
+[Stage 3] Blind edge-girth BFS (cap 16) finished in 0.30s
+          Exact global BFS girth of G_exp = 3 | cut (inter-block) edges = 1916499
+[Stage 4] Blind block decomposition & exact per-block DFS PASS in 1.26s
+          Discovered quotient blocks N_Q = 1277666 (every block verified 3-port cut on 3 distinct ports)
+          Block sizes: {8-vtx: 93587, 15-vtx: 1184079}
+          Internal simple cycle lengths across all blocks: {3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15} (ZERO hits in {4, 8, 16, 32, 64, 128})
+[Stage 5] Quotient Q structure PASS in 0.05s | connected=true | 3-regular=true | bipartite=true (no odd cycles)
+          Small blocks (floor=3): 93587 | exact min pairwise distance in Q >= 5 (0 pairs at distance <= 4)
+          Tail bound (L >= 34): expanded length >= 130 > 128 (UNCONDITIONAL PASS)
+[Stage 6] Exhaustive ALL-VERTEX (1277666/1277666) zero-symmetry BFS + cycle search finished in 497.51s
+          Exact quotient BFS girth g(Q) = 30
+          Global simple 30-cycles in Q  = 45995976 | min expanded length = 129
+          Global simple 32-cycles in Q  = 168651912 | min expanded length = 131
+          Total simple cycles L <= 32   = 214647888
+          Shortest inter-block cycle in G_exp = 129 (> 128)
+          Shortest cycle lengths in {4, 8, 16, 32, 64, 128}: NONE (0 hits)
+[Stage 7] Running Hostile Tamper Controls directly on loaded G_exp...
+[TAMPER-1 PASS] Single-block port flip on block 16054 (ports 1<->0; 1 of 1277666 blocks mutated, symmetry broken):
+                CAUGHT forbidden C_128! Quotient L=30, expanded interval=[128, 422].
+                Edge-verified 128-cycle in tampered G_exp (first 10 vertices): [57707, 57711, 57719, 57705, 240812, 240816, 240824, 240810, 578539, 578542, ...]
+[TAMPER-2 PASS] Internal degree-preserving 2-switch on block 0 ((0,9),(2,5) -> (0,2),(9,5)):
+                CAUGHT forbidden internal C_4 in block 0 (rejected immediately).
+          Hostile tamper controls PASS (2/2 caught) in 1.69s
+==========================================================================
+VERDICT: ALL INDEPENDENT CHECKS PASSED in 505.09s (0 cycles in {4,8,16,32,64,128})
+==========================================================================
++ echo CHECK2_EXIT 0
+CHECK2_EXIT 0
++ echo PIPELINE_DONE
+PIPELINE_DONE

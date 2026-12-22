@@ -1,0 +1,36 @@
+# MANIFEST_SHA256.txt — Erdős #64, k = 7 submission package
+# Repo: derfredy/erdos-problems, folder problems/64-power2-cycles/
+# Generated 2026-12-22 (UTC). Verify the package files with:
+#   cd problems/64-power2-cycles && sha256sum -c MANIFEST_SHA256.txt
+# (comment lines are ignored by sha256sum).
+
+11d80f0f6f6605caa94a8c1d48b0de84df7a2644f393307c45e1b33e1d8f182c  WRITEUP.md
+fda604e285bb0c27dcb0691bcb720fab7fbeb006b2cc960f93c573ad762ad900  README_VERIFY.md
+da84371abdf5ce703ebe1de6887d630e27063c07f689bc9197b38c711bf2092e  logs/pipeline_indep_2026-12-21.log
+6896684e72b3eb60dbb0b0251306e9fad69d514090d2de511f7f4a2160acb4bc  logs/verify_k7_2026-12-21.log
+177eba3fd4479e4ca8ad89aace3160c98eaf240df701c9d9c6ccfdd35d319f67  logs/verify_k7_all5_2026-12-22.log
+
+# ---------------------------------------------------------------------------
+# Upstream artifacts pinned by this submission (reference section — not part
+# of this package; all values re-verified by this submission on 2026-12-22).
+#
+# Source: Zenodo record https://doi.org/10.5281/zenodo.25365292
+# (Reid Ryo Kawane, v7.0, 18 Dec 2026). Full reproduction instructions:
+# README_VERIFY.md.
+# ---------------------------------------------------------------------------
+#
+# Downloaded from Zenodo, SHA-256 verified:
+#   1566d8fa941f3ba916ab9da072f0f8ddd9bc0019e1b00a2f35a9d2bca26f528f  archive_v4.zip      (133,580,765 bytes)
+#   44f88b5f766bff18fe3d1822b96220733a9bfe68aba4a3eedf7861eccd435448  checker_v7.zip      (23,974 bytes)
+#
+# Inside checker_v7.zip (Kawane's SHA256SUMS_V7_CHECKER.txt):
+#   36390F539044B0DD6E062854310E0E8F466D4A992BCF5614C7874A83ACBB0CE8  verify_h7_bfs_quotient_indep.c
+#   68501452365AC448C8F3D925B13F5D12B14345FD888C75A16CF411EC6F8637E4  receipts/receipt_S313_cubic_H7_n18513950.txt
+#   7271E5569ACAD316D0B22F0819F79DACC8FDDA6E182E4B9149781B9AB72C760B  receipts/receipt_S313_mindeg3_H8star_n18509881.txt
+#   A8F5A95441E29E07964A2675CA891F50FBF6EE2E0F91BF42CE161BBA9877CA1B  README_V7_INDEP_CHECKER.txt
+#
+# Canonical edge exports — NOT published here (466/467 MB); regenerate them
+# with the commands in README_VERIFY.md section 3. Hashes are also pinned in
+# the archive's scripts/k7_expanded_edge_hashes.json:
+#   CD0D1607F413F3C21E4DCD8FF09563CC5BFB03C32B1EC61E01B232F5E5B4DF09  S313_cubic_H7.edges        (466,543,320 bytes)
+#   72641B5CD325A338686BDC57CDA0A60E1200024208CEE01081D540B0C323B03C  S313_mindeg3_H8star.edges  (467,222,843 bytes)

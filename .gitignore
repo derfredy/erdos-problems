@@ -12,3 +12,5 @@ data/
 .env
 .DS_Store
 *.log
+# EXCEPCIÓN: transcripts de evidencia del envío #64 — forman parte del paquete
+!problems/64-power2-cycles/logs/*.log
