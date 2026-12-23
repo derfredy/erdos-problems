@@ -14,3 +14,5 @@ data/
 *.log
 # EXCEPCIÓN: transcripts de evidencia del envío #64 — forman parte del paquete
 !problems/64-power2-cycles/logs/*.log
+# EXCEPCIÓN: transcripts de evidencia de la verificación #302 — forman parte del paquete
+!problems/302-independent-verification/logs/*.log

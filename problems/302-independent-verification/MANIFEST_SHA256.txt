@@ -1,0 +1,32 @@
+# MANIFEST_SHA256.txt — Erdős #302 independent verification package
+# Generated 2026-12-23. Upstream hashes verified with `sha256sum -c` against
+# downloaded copies at audit time (reproduce via README_VERIFY.md §1-2).
+# Package-file hashes (bottom section) appended by shell redirect and
+# verified in place: sha256sum -c MANIFEST_SHA256.txt
+#
+# Upstream: github.com/davidautentico/erdos_problems_from_jaen
+#   branch main, commit 8b06c4e0346be0b50dea34adcc7bdf05ccc53617
+#   (2026-12-22T21:49:35Z; proof files byte-identical to d3018a0, the commit
+#    reviewed in submission 787j6q — VERIFIED 2026-12-23)
+
+# --- executed code (problems/302/code/) ---
+# 55696e90e347d36055a3453fe2de0a6ffaf93c499261524d4f41e56ce4cb023c  middle.py
+# a99af191bb355fd7e1c4d01b7aae753479ac4bc6ebd7aeb00c5bf9fd60caef8a  odd.py
+# a9732ae560b0cc7d070067e80ee90aad9f149bf13a81ae6c84be37f77fc2c7b9  check.py
+# 7d17b46636c970e730137152c5349b4037aa9050709868ba7e48cf065475bf8a  paths.py
+
+# --- proof notes (problems/302/proofs/) ---
+# f77c350641a1839582cc37631e637633b068c0b4af17dc486a173c00cb302de3  odd.md
+# 7fba21a30c58c5588ac12baafd69954fd0fc2f5a9699d1db22e618b0a08efe7a  lower.md
+# 78ea8bc2c591688f9c91ab3909d380237a9dc46a453eb6f39276ef20507607e2  middle.md
+# 3a7420e3ee47b8b140aa5bb6a93bd691eb3e55e50358aa89872a2b6a4b4ff932  rate.md
+# 741c9c2c6ce29dd899198546e0ed6822211cbe73bfd6ab9549d9751aedaade80  frontier.md
+
+12906adbb95c965f6f262eb2e495eaa7c0c6d7a71028dcc7cff623759e967512  WRITEUP.md
+a487031ada646e8eec2ff116bfb47278baa35e42accd229a0fdb79edb4c1e994  README_VERIFY.md
+245c926d3ca7d22e48ac90d28aa8072b0bf80be4b3bed1307c694c46c2919d2f  logs/check_rerun.log
+245c926d3ca7d22e48ac90d28aa8072b0bf80be4b3bed1307c694c46c2919d2f  logs/check_run.log
+232396d484ef93b625791cc5d5a0171749f2675b0ea88c53a523442ed8900c73  logs/middle_rerun.log
+232396d484ef93b625791cc5d5a0171749f2675b0ea88c53a523442ed8900c73  logs/middle_run.log
+a34f2a17d0f4fe73d0ac9f434e8cf45f569c06f2ea10bb0cd257f34de9c9be2a  logs/odd_rerun.log
+a34f2a17d0f4fe73d0ac9f434e8cf45f569c06f2ea10bb0cd257f34de9c9be2a  logs/odd_run.log

@@ -29,6 +29,34 @@ No new bound is claimed; both verification programs are the original author's
 (published in his Zenodo record). This folder is the reconstruction + audit
 trail. Verdict label claimed: PARTIAL.
 
+### `302-independent-verification/` — independent audit trail for the #302 lower-bound proof (Erdős #302)
+
+**Second read + machine-checked execution of the author's scripts.** No new
+bound is claimed. The proof notes (odd.md Appendix A, lower.md §5–§7,
+middle.md §2–§4, rate.md constants) were read line by line; the three
+dependency sections were not individually re-derived in prior reviews ("Not
+checked"). This package: (1) runs the author's own scripts (`middle.py`,
+`odd.py`, `check.py` — sha256-pinned to upstream commit `8b06c4e`) in a fresh
+Python 3.10 environment — rational-bound checks pass, the `group()` experiment
+to n ≤ 10⁶ with independent divisor reconstruction, the odd-balance sweep
+matching the published numbers exactly, inclusion–exclusion checks to n ≤ 48;
+(2) derives three statements the proofs use implicitly (the 126/192 = 3·6·7/192
+Markov bound, the factor 4 = (1−1/2)^{−2}, the implicit J ≥ 2⁴²);
+(3) documents version pinning (main byte-identical to the reviewed commit
+`d3018a0`) with `sha256sum -c`-reproducible hashes.
+
+- `WRITEUP.md` — full write-up (statement, what was already known, method,
+  derived clarifications, honest limits, AI disclosure).
+- `README_VERIFY.md` — exact reproduction commands + every SHA-256 (author's
+  scripts, upstream commit pinned).
+- `logs/` — transcripts: original run + re-run (byte-identical — determinism
+  confirmed).
+- `MANIFEST_SHA256.txt` — hashes of this package + upstream pins.
+
+All executed programs are the original author's
+(github.com/davidautentico/erdos_problems_from_jaen). Claim category:
+question (second read); no new bound.
+
 ### `712-turan/` — Turán-type problem for K₄³-free 3-graphs (Erdős #712)
 
 **ex₃(10, K₄³) = 75** — computed and certified. The value was conjectured (OEIS
