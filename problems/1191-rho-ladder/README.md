@@ -1,7 +1,7 @@
 # Erdős #1191 — exact values ρ₂₂ … ρ₂₇ of the finite quadratic Golomb profile
 
 **Submitted to:** erdosproblemaday.com, problem #1191 (claim = PARTIAL).
-**Author:** DerFredy (l1ndr3@gmail.com).
+**Author:** DerFredy (l13ndr3@gmail.com).
 **Date:** 2026-12-23.
 
 ## Claim
