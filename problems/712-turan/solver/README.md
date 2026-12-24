@@ -18,7 +18,7 @@ independently reproducible.
   Model: one binary variable per triple, one constraint per 4-subset
   (sum of its 4 triples <= 3), plus *valid subset cuts* for m = 5..10 built
   from certified exact values ex₃(m, K₄³) for m < n (OEIS A140462 /
-  Frobmader values 4, 7, 14, 23, 36, 54, 75 for m = 4..10).
+  Frohmader values 4, 7, 14, 23, 36, 54, 75 for m = 4..10).
   The model specification is in `../WRITEUP.md`.
 - `verify_ex3.py` — independent verifier (stdlib only). Checks a result JSON
   for: structure, K₄³-freeness by brute force over all C(n,4) subsets,
