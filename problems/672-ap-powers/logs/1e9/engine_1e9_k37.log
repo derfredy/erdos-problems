@@ -1,0 +1,4 @@
+X=1000000000 K=37 lmin=7 lmax=1024 smooth(36-smooth)=270648
+l=7 |S_l|=270648
+l=7 done in 420.2s
+DONE X=1000000000 K=37 found=0

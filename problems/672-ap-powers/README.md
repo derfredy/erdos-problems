@@ -1,19 +1,30 @@
-# Erdős #672 — bounded nonexistence for k = 35..38 pushed to M ≤ 5×10^8
+# Erdős #672 — bounded nonexistence for k = 35..38 pushed to M ≤ 10^9
 
 **Claim (verified, computational):** for progression lengths k = 35, 36, 37, 38
 there is **no primitive arithmetic progression of positive integers whose
-product is a perfect power** with largest term M ≤ 500,000,000.
-Engine + independent checker, both `found=0` for all four k (logs in `logs/`).
+product is a perfect power** with largest term M ≤ 1,000,000,000.
+Engine + independent checker, both `found=0` for all four k
+(logs in `logs/` and `logs/1e9/`).
+
+The M ≤ 5×10^8 version was submitted as **gjjb3t** and returned **VERIFIED**
+(2026-12-24). This follow-up doubles the bound with the same two instruments
+(run 2026-12-24): smooth-set sizes at 10^9 are 270,648 (k=35..37) and 361,173
+(k=38); engine 67–85 s wall per k (24 threads), checker 6.3–10.3 min per k
+(single-threaded). Note the site's 2026-12-24 correction: for k = 35..38 and
+l ≥ 7, Shorey–Tijdeman (1990) already forces any counterexample to have a term
+≥ 37^7 ≈ 9.5×10^10 (k=35,36) or 41^7 ≈ 1.9×10^11 (k=37,38) — both bounds of
+this package are computational confirmations inside a range the 1990 theorem
+excludes, not new theoretical frontiers.
 
 This improves the site's July-2026 certified bounds
 ([erdosproblemaday.com/report/672](https://erdosproblemaday.com/report/672)):
 
-| k | previous (site, Jul-2026) | new (this package) | factor |
+| k | previous (site, Jul-2026) | gjjb3t (VERIFIED) | this package (follow-up) |
 |---|---|---|---|
-| 35 | 13,357,343 | **500,000,000** | 37.4× |
-| 36 | 13,750,206 | **500,000,000** | 36.4× |
-| 37 | 47,045,881 | **500,000,000** | 10.6× |
-| 38 | 47,045,881 | **500,000,000** | 10.6× |
+| 35 | 13,357,343 | 500,000,000 | **1,000,000,000** (74.9×) |
+| 36 | 13,750,206 | 500,000,000 | **1,000,000,000** (72.8×) |
+| 37 | 47,045,881 | 500,000,000 | **1,000,000,000** (21.3×) |
+| 38 | 47,045,881 | 500,000,000 | **1,000,000,000** (21.3×) |
 
 ## Problem (#672)
 
@@ -70,8 +81,7 @@ The engine's LMAX clamp (1024) is therefore lossless in this range.
     ./verify672 500000000 35 7                    # expect VERIFYDONE ... found=0
 
 Or run `scripts/verify.sh` (quick calibration tier) / `scripts/verify.sh full`
-(the four claim runs, engine + checker; ~2 hours single-threaded per k with
-the checker).
+(engine + checker at X = 5×10^8 and X = 10^9 for k = 35..38).
 
 Controls (all passed before the claim was trusted):
 
@@ -93,9 +103,16 @@ Controls (all passed before the claim was trusted):
    engine returns found=0 — an independent method reproducing the site's
    certified number, then extending it.
 
-Raw run logs for the claim itself: `logs/sweep_5e8.log` (engine, 4/4 k) and
-`logs/verify_5e8.log` (checker, 4/4 k). `logs/sweep_5e7.log` is a smaller
-sweep kept for timing context.
+Raw run logs: gjjb3t tier (M ≤ 5×10^8): `logs/sweep_5e8.log` (engine, 4/4 k),
+`logs/verify_5e8.log` (checker, 4/4 k); `logs/sweep_5e7.log` is a smaller
+sweep kept for timing context. Follow-up tier (M ≤ 10^9, run 2026-12-24):
+`logs/1e9/engine_1e9_k35..38.log` (engine, 4/4 `found=0`),
+`logs/1e9/checker_1e9_k35..38.log` (checker, 4/4 `VERIFYDONE found=0`),
+`logs/1e9/tick_master.log` (wall-clock run record) and
+`logs/1e9/tick_status` (`TICKDONE 2026-12-24T10:49:51Z`). Engine times are
+CPU time via `clock()` (24 threads): 453.0/451.0/420.2/859.4 s for k=35..38;
+wall times 67/73/67/85 s (tick record). Checker (single-threaded): 380/383/383/
+620 s wall for k=35..38.
 
 ## Honest scope
 
@@ -103,9 +120,10 @@ sweep kept for timing context.
   l ≤ 6 theorems cited above, which were NOT re-verified computationally here).
 - Primitive APs of positive integers only (gcd(n,d)=1, n ≥ 1); non-primitive
   progressions reduce to primitive by dividing out gcd(n,d).
-- The problem is NOT settled for k = 35..38: counterexamples with M > 5×10^8
-  are not excluded. A sweep to X = 10^9 was started but NOT completed; no
-  claim is made beyond 5×10^8.
+- The problem is NOT settled by this computation: counterexamples with
+  M > 10^9 are not excluded here. (The site's 2026-12-24 correction notes
+  Shorey–Tijdeman (1990) already forces M ≥ 37^7 ≈ 9.5×10^10 for k=35,36 and
+  M ≥ 41^7 ≈ 1.9×10^11 for k=37,38 — above both bounds of this package.)
 - We did not replay the site's exact instrument (their 47M bound for k=37/38
   is a different computation); we independently reproduced their 13.36M bound
   for k=35 with our own exhaustive method, then extended.

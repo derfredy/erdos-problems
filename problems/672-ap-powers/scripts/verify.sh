@@ -2,8 +2,8 @@
 # verify.sh — reproduction harness for the #672 claim.
 #   ./scripts/verify.sh        quick tier (~2 min): controls + calibration at
 #                              the site's own bound X=13,357,343 (expect found=0)
-#   ./scripts/verify.sh full   claim tier (~2 h single-thread per k): engine +
-#                              independent checker at X=5e8 for k=35..38
+#   ./scripts/verify.sh full   claim tier: engine + independent checker at
+#                              X=5e8 and X=1e9 for k=35..38
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -35,11 +35,13 @@ echo "== calibration: site's own certified bound X=13,357,343, k=35 (expect foun
 echo "OK"
 
 if [ "${1:-}" = "full" ]; then
-  for k in 35 36 37 38; do
-    echo "== FULL engine X=500000000 k=$k =="
-    ./sieve672 500000000 "$k" 7 | tail -1
-    echo "== FULL checker X=500000000 k=$k =="
-    ./verify672 500000000 "$k" 7 | tail -1
+  for X in 500000000 1000000000; do
+    for k in 35 36 37 38; do
+      echo "== FULL engine X=$X k=$k =="
+      ./sieve672 "$X" "$k" 7 | tail -1
+      echo "== FULL checker X=$X k=$k =="
+      ./verify672 "$X" "$k" 7 | tail -1
+    done
   done
 fi
 echo "ALL CONTROLS PASS"
