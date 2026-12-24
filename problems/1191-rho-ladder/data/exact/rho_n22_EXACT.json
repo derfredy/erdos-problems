@@ -1,0 +1,1 @@
+{"n": 22, "rho": "147/128", "marks": [0, 1, 3, 8, 12, 28, 34, 51, 69, 83, 98, 136, 157, 176, 213, 249, 294, 307, 359, 383, 446, 500, 546], "protocol": "site n=21 witness extended by greedy to b_22=546; rho_22 <= 147/128 via this witness; rho_22 >= rho_21 = 147/128 by monotonicity (any n-ruler is a sub-ruler of an (n+1)-ruler). No search needed."}

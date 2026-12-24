@@ -1,0 +1,13 @@
+[tg_report] enviado OK: [alerta] ladder-n27: LANZADO — bisect n=27 en (206/169, 995/729]: 842 candidatos
+[tg_report] enviado OK: [alerta] ladder-n27: PROGRESS t+0m — paso 1: 517/400 ~ 1.292500 SAT (98344 nodos
+[tg_report] enviado OK: [alerta] ladder-n27: PROGRESS t+2m — paso 2: 407/324 ~ 1.256173 SAT (2560944 nod
+[tg_report] enviado OK: [alerta] ladder-n27: PROGRESS t+16m — paso 3: 599/484 ~ 1.237603 SAT (14794297 n
+[tg_report] enviado OK: [alerta] ladder-n27: FINISH ABORT t+18m — verdict ERROR en 199/162 ~ 1.228395
+  --resume: intervalo del checkpoint (206/169, 995/729] desde _bisect_n27_state.json
+bisect n=27: 842 candidates in (206/169, 995/729]
+  UB 995/729: SAT confirmado previamente — se salta re-verificación (resume)
+  resume: checkpoint loaded — intervalo [1, 842] de 842 candidatos
+  mid[421/842] 517/400 ~ 1.292500: SAT (98344 nodes, 8.7s) -> go lower
+  mid[211/842] 407/324 ~ 1.256173: SAT (2560944 nodes, 149.8s) -> go lower
+  mid[106/842] 599/484 ~ 1.237603: SAT (14794297 nodes, 819.0s) -> go lower
+  mid[53/842] 199/162 ~ 1.228395: ERROR — STOP, inspect

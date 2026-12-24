@@ -1,0 +1,1 @@
+{"n": 25, "rho": "(Fraction(695, 576), (695, 24))", "marks": [0, 1, 4, 6, 13, 21, 35, 59, 75, 86, 119, 138, 156, 186, 233, 243, 282, 332, 374, 410, 442, 503, 546, 612, 695, 751], "protocol": "binary search first SAT; below-UNSAT via monotonicity of SAT in V"}

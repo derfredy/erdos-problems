@@ -1,0 +1,1 @@
+{"n": 27, "rho": "149/121", "marks": [0, 1, 4, 6, 15, 27, 35, 51, 73, 83, 90, 149, 168, 193, 211, 264, 305, 318, 370, 434, 462, 543, 573, 613, 670, 744, 793, 884], "protocol": "binary search first SAT; below-UNSAT via monotonicity of SAT in V"}

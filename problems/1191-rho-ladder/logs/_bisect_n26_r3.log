@@ -1,0 +1,4 @@
+bisect n=26: 38 candidates in (233/192, 591/484]
+[tg_report] enviado OK: [alerta] ladder-n26: LANZADO — bisect n=26 en (233/192, 591/484]: 38 candidatos,
+  UB 591/484 ~ 1.221074: SAT confirmed (10708108 nodes, 483.4s)
+[tg_report] enviado OK: [alerta] ladder-n26: PROGRESS t+8m — UB 591/484 SAT confirmado (10708108 nodos, 

@@ -1,0 +1,15 @@
+[tg_report] enviado OK: [alerta] ladder-n26: LANZADO — bisect n=26 en (823/676, 395/324]: 10 candidatos,
+[tg_report] enviado OK: [alerta] ladder-n26: PROGRESS t+9m — paso 1: 352/289 ~ 1.217993 UNSAT (15143169 
+[tg_report] enviado OK: [alerta] ladder-n26: PROGRESS t+16m — paso 2: 206/169 ~ 1.218935 SAT (9831197 no
+[tg_report] enviado OK: [alerta] ladder-n26: PROGRESS t+28m — paso 3: 440/361 ~ 1.218837 UNSAT (16236206
+[tg_report] enviado OK: [alerta] ladder-n26: FINISH EXACT t+28m — rho_26 = 206/169 (~1.218935); witness 
+  --resume: intervalo del checkpoint (823/676, 395/324] desde _bisect_n26_state.json
+bisect n=26: 10 candidates in (823/676, 395/324]
+  UB 395/324: SAT confirmado previamente — se salta re-verificación (resume)
+  resume: checkpoint loaded — intervalo [1, 10] de 10 candidatos
+  mid[5/10] 352/289 ~ 1.217993: UNSAT (15143169 nodes, 588.1s) -> go higher
+  mid[8/10] 206/169 ~ 1.218935: SAT (9831197 nodes, 386.9s) -> go lower
+  mid[7/10] 440/361 ~ 1.218837: UNSAT (16236206 nodes, 747.9s) -> go higher
+
+*** rho_26 = 206/169 EXACT (bisect; all candidates below UNSAT by monotonicity) ***
+marks: [0, 1, 4, 6, 13, 24, 32, 49, 76, 90, 106, 127, 161, 194, 223, 258, 304, 314, 373, 423, 438, 517, 539, 577, 702, 744, 824]

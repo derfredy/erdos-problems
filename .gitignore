@@ -16,3 +16,10 @@ data/
 !problems/64-power2-cycles/logs/*.log
 # EXCEPCIÓN: transcripts de evidencia de la verificación #302 — forman parte del paquete
 !problems/302-independent-verification/logs/*.log
+# EXCEPCIÓN: evidencia del paquete #1191 (witnesses + ladders + gap certificates) —
+# pedida por el revisor del veredicto httr89 (los data/ y logs/ listados en
+# MANIFEST_SHA256 deben estar en el repo para que check_witness.py/verify_gap.py funcionen)
+!problems/1191-rho-ladder/data/
+!problems/1191-rho-ladder/logs/*.log
+# EXCEPCIÓN: transcripts de evidencia del paquete #672 — ídem (pedidos por el revisor de gjjb3t)
+!problems/672-ap-powers/logs/*.log

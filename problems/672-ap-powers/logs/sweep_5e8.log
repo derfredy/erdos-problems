@@ -1,0 +1,20 @@
+### X=5e8 k=35
+X=500000000 K=35 lmin=7 lmax=1015 smooth(34-smooth)=212575
+l=7 |S_l|=212575
+l=7 done in 210.0s
+DONE X=500000000 K=35 found=0
+### X=5e8 k=36
+X=500000000 K=36 lmin=7 lmax=1024 smooth(35-smooth)=212575
+l=7 |S_l|=212575
+l=7 done in 205.3s
+DONE X=500000000 K=36 found=0
+### X=5e8 k=37
+X=500000000 K=37 lmin=7 lmax=1024 smooth(36-smooth)=212575
+l=7 |S_l|=212575
+l=7 done in 190.6s
+DONE X=500000000 K=37 found=0
+### X=5e8 k=38
+X=500000000 K=38 lmin=7 lmax=1024 smooth(37-smooth)=280540
+l=7 |S_l|=280540
+l=7 done in 311.0s
+DONE X=500000000 K=38 found=0
