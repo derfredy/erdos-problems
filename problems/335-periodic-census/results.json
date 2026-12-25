@@ -1,0 +1,46 @@
+{
+  "problem": 335,
+  "title": "Exhaustive census of purely periodic sumset-equality pairs, q = 1..20",
+  "definitions": {
+    "space": "ordered pairs of NONEMPTY residue subsets S,T of Z/qZ with |S|+|T| <= q, ordered and residue-labelled (no quotienting)",
+    "test": "|S+T| = |S|+|T| with S+T the cyclic sumset mod q",
+    "columns": {
+      "c1": "all equality pairs",
+      "c2": "equality pairs with density sum < 1 (|S|+|T| < q)",
+      "c3": "equality pairs with density sum = 1 (|S|+|T| = q)",
+      "c4": "equality pairs with Stab(S) cap Stab(T) = {0} (no nonzero common period shift)",
+      "c5": "equality pairs with Stab(S+T) = {0} (aperiodic sum support)"
+    },
+    "stab": "Stab(X) = {g in 1..q-1 : X+g = X mod q}"
+  },
+  "rows": [
+    {"q": 1,  "c1": 0,            "c2": 0,         "c3": 0,          "c4": 0,          "c5": 0, "status": "calibration"},
+    {"q": 2,  "c1": 0,            "c2": 0,         "c3": 0,          "c4": 0,          "c5": 0, "status": "calibration"},
+    {"q": 3,  "c1": 0,            "c2": 0,         "c3": 0,          "c4": 0,          "c5": 0, "status": "calibration"},
+    {"q": 4,  "c1": 16,           "c2": 0,         "c3": 16,         "c4": 16,         "c5": 0, "status": "calibration"},
+    {"q": 5,  "c1": 150,          "c2": 50,        "c3": 100,        "c4": 150,        "c5": 50, "status": "calibration"},
+    {"q": 6,  "c1": 1080,         "c2": 504,       "c3": 576,        "c4": 1080,       "c5": 432, "status": "calibration"},
+    {"q": 7,  "c1": 5292,         "c2": 2744,      "c3": 2548,       "c4": 5292,       "c5": 2744, "status": "calibration"},
+    {"q": 8,  "c1": 21200,        "c2": 10304,     "c3": 10896,      "c4": 21184,      "c5": 9472, "status": "calibration"},
+    {"q": 9,  "c1": 77436,        "c2": 33372,     "c3": 44064,      "c4": 77436,      "c5": 32562, "status": "calibration"},
+    {"q": 10, "c1": 264550,       "c2": 89850,     "c3": 174700,     "c4": 264400,     "c5": 82600, "status": "calibration"},
+    {"q": 11, "c1": 907016,       "c2": 224092,    "c3": 682924,     "c4": 907016,     "c5": 224092, "status": "calibration"},
+    {"q": 12, "c1": 3152104,      "c2": 496584,    "c3": 2655520,    "c4": 3151008,    "c5": 451440, "status": "calibration"},
+    {"q": 13, "c1": 11388572,     "c2": 1094444,   "c3": 10294128,   "c4": 11388572,   "c5": 1094444, "status": "extension"},
+    {"q": 14, "c1": 42268184,     "c2": 2380028,   "c3": 39888156,   "c4": 42262892,   "c5": 2234792, "status": "extension"},
+    {"q": 15, "c1": 159540900,    "c2": 4914500,   "c3": 154626400,  "c4": 159540750,  "c5": 4774950, "status": "extension"},
+    {"q": 16, "c1": 610697168,    "c2": 10663232,  "c3": 600033936,  "c4": 610675968,  "c5": 10131456, "status": "extension"},
+    {"q": 17, "c1": 2353297522,   "c2": 21919494,  "c3": 2331378028, "c4": 2353297522, "c5": 21919494, "status": "extension"},
+    {"q": 18, "c1": 9119278512,   "c2": 48856464,  "c3": 9070422048, "c4": 9119199996, "c5": 46708488, "status": "extension"},
+    {"q": 19, "c1": 35436453120,  "c2": 101150756, "c3": 35335302364,"c4": 35436453120,"c5": 101150756, "status": "extension"},
+    {"q": 20, "c1": 138050272966, "c2": 224705050, "c3": 137825567916,"c4": 138050008400,"c5": 218858400, "status": "extension"}
+  ],
+  "verification": {
+    "calibration": "q=1..12 rows reproduced exactly (60/60 values) against the published working-report table (wave 5v, July 2026)",
+    "serial_vs_parallel": "q=13 identical under 1 worker and 14 workers",
+    "prime_closed_form": "c3(prime q) = sum_{k=1}^{q-1} (C(q,k)^2 - q*C(q,k)) matched exactly for q=13,17,19 (site report independent check #3)",
+    "prime_structure": "for prime q: c4=c1 and c5=c2 (only shift-invariant subsets are empty/full, both excluded) — verified q=13,17,19",
+    "growth": "c1(q+1)/c1(q) -> 4 (3.71 at q=14 ... 3.90 at q=20), consistent with the 4^q pair-space scale"
+  },
+  "runtime": "q=13..20 in 14m51s wall on 14 workers (16-core container), static C binary, ~250 GB pair-space total"
+}
