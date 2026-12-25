@@ -111,3 +111,29 @@ scripts/check_witness.py              independent witness checker
 scripts/verify_gap.py                 exactness gap certificate (S_n density check)
 scripts/verify.sh                     reproduction guide (fast → full)
 ```
+
+
+---
+
+## Extension 2026-12-25: n = 28, 29 exact; n = 30 upper bound
+
+- **rho_28 = 61/49 EXACT** — witness `data/exact/rho_n28_EXACT.json` (29 marks, b_28 = 976).
+  Protocol: bisect over the 86 candidates of S_28 ∩ (149/121, 61/49]; UNSAT at the top steps
+  (239/192: 85,415,869 nodes; 778/625: 85,415,931 nodes; plus earlier runs — logs/_bisect_n28_r1..r3.log);
+  all candidates below UNSAT by monotonicity of SAT in the bound V.
+- **rho_29 = 495/392 EXACT** — witness `data/exact/rho_n29_EXACT.json` (30 marks, b_29 = 1028).
+  UNSAT steps include 101/80 (341,376,156 nodes), 611/484 (340,232,598), 725/576 (263,833,297),
+  727/576 (326,219,171) — logs/_bisect_n29_r1..r2.log.
+- **rho_30 <= 1087/841** explicit witness `data/tests/rho_n30_ub.json` (31 marks, b_30 = 1140,
+  465 distinct differences). Exact rho_30 remains OPEN: bracket (495/392, 1087/841],
+  231 unexplored ladder candidates at pause (logs/_bisect_n30_state.json).
+- Engine: `scripts/rho_dfs.py` UNCHANGED — the same calibrated replica accepted in the n<=27 review
+  (submission httr89, VERIFIED; reproduces all 9 published site UNSAT node counts for n=13..21).
+  Node counts are machine-independent (pure Python integer arithmetic, deterministic single-threaded search).
+- Independent witness re-check for this commit (exact fractions, no search): all three witnesses are
+  Golomb rulers whose max b_k/k^2 equals the claimed value exactly (61/49, 495/392, 1087/841).
+- Boundary UNSAT replays at these sizes cost 2.3–9.5 h per step and were NOT re-run; they rest on the
+  calibrated engine, exactly as in the n<=27 review. scripts/check_witness.py replays any witness in seconds.
+
+Honest scope: finite computational extension of the exact quadratic table by two steps (n=27 -> 29)
+plus one verified upper bound at n=30. The asymptotic questions of #1191 remain open.

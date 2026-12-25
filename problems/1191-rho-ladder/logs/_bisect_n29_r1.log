@@ -1,0 +1,9 @@
+[tg_report] enviado OK: [alerta] ladder-n29: LANZADO — bisect n=29 en (61/49, 1136/841]: 761 candidatos,
+[tg_report] enviado OK: [alerta] ladder-n29: PROGRESS t+1m — paso 1: 946/729 ~ 1.297668 SAT (1520760 nod
+[tg_report] enviado OK: [alerta] ladder-n29: PROGRESS t+53m — paso 2: 997/784 ~ 1.271684 SAT (62586983 n
+[tg_report] enviado OK: [alerta] ladder-n29: PROGRESS t+250m — paso 3: 725/576 ~ 1.258681 UNSAT (2638332
+[tg_report] enviado OK: [alerta] ladder-n29: PROGRESS t+383m — paso 4: 62/49 ~ 1.265306 SAT (172437748 n
+[tg_report] enviado OK: [alerta] ladder-n29: PROGRESS t+632m — paso 5: 727/576 ~ 1.262153 UNSAT (3262191
+[tg_report] enviado OK: [alerta] ladder-n29: PROGRESS t+746m — paso 6: 427/338 ~ 1.263314 SAT (148632399
+[tg_report] enviado OK: [alerta] ladder-n29: PROGRESS t+862m — paso 7: 495/392 ~ 1.262755 SAT (144299747
+[tg_report] enviado OK: [alerta] ladder-n29: PROGRESS t+1132m — paso 8: 611/484 ~ 1.262397 UNSAT (340232

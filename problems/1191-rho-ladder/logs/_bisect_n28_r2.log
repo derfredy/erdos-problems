@@ -1,0 +1,17 @@
+  --resume: intervalo del checkpoint (149/121, 61/49] desde _bisect_n28_state.json
+bisect n=28: 86 candidates in (149/121, 61/49]
+[tg_report] enviado OK: [alerta] ladder-n28: LANZADO — bisect n=28 en (149/121, 61/49]: 86 candidatos, U
+  UB 61/49: SAT confirmado previamente — se salta re-verificación (resume)
+  resume: checkpoint loaded — intervalo [1, 86] de 86 candidatos
+  mid[43/86] 655/529 ~ 1.238185: UNSAT (56891002 nodes, 2379.0s) -> go higher
+[tg_report] enviado OK: [alerta] ladder-n28: PROGRESS t+39m — paso 1: 655/529 ~ 1.238185 UNSAT (56891002
+  mid[65/86] 601/484 ~ 1.241736: UNSAT (72908511 nodes, 3171.4s) -> go higher
+[tg_report] enviado OK: [alerta] ladder-n28: PROGRESS t+92m — paso 2: 601/484 ~ 1.241736 UNSAT (72908511
+  mid[76/86] 975/784 ~ 1.243622: UNSAT (81822717 nodes, 3580.4s) -> go higher
+[tg_report] enviado OK: [alerta] ladder-n28: PROGRESS t+152m — paso 3: 975/784 ~ 1.243622 UNSAT (8182271
+  mid[81/86] 841/676 ~ 1.244083: UNSAT (82991910 nodes, 3677.0s) -> go higher
+[tg_report] enviado OK: [alerta] ladder-n28: PROGRESS t+213m — paso 4: 841/676 ~ 1.244083 UNSAT (8299191
+  stop-file during DFS — checkpoint saved, exiting clean
+
+STOPPED_BY_USER — checkpoint en _bisect_n28_state.json; relanzar con --resume
+[tg_report] enviado OK: [alerta] ladder-n28: FINISH STOPPED_BY_USER t+228m — bisect n=28 checkpointed en

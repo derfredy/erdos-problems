@@ -1,0 +1,9 @@
+[tg_report] enviado OK: [alerta] ladder-n28: LANZADO — bisect n=28 en (149/121, 61/49]: 86 candidatos, U
+[tg_report] enviado OK: [alerta] ladder-n28: FINISH STOPPED_BY_USER t+3m — bisect n=28 checkpointed en _
+  --resume: intervalo del checkpoint (149/121, 61/49] desde _bisect_n28_state.json
+bisect n=28: 86 candidates in (149/121, 61/49]
+  UB 61/49: SAT confirmado previamente — se salta re-verificación (resume)
+  resume: checkpoint loaded — intervalo [1, 86] de 86 candidatos
+  stop-file during DFS — checkpoint saved, exiting clean
+
+STOPPED_BY_USER — checkpoint en _bisect_n28_state.json; relanzar con --resume
