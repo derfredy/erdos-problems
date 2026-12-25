@@ -61,6 +61,6 @@ Last term a_999999 = 23403308398. `run_log.txt` — generator progress log
 ## Verifiability
 
 The generator is deterministic and self-contained; a reviewer can
-reproduce the entire sequence from source in ≈ 2.2 h single-core, or
+reproduce the entire sequence from source in ≈ 1.5 h single-core, or
 verify the shipped `seq1m.bin` against the calibration anchors above in
 seconds.
