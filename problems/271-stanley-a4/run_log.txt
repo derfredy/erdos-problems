@@ -1,0 +1,11 @@
+term 99999 = 259635985  elapsed 15s  rate 6814 terms/s
+term 199999 = 1333037726  elapsed 137s  rate 1462 terms/s
+term 299999 = 3196819517  elapsed 391s  rate 767 terms/s
+term 399999 = 3820327932  elapsed 799s  rate 501 terms/s
+term 499999 = 8212013549  elapsed 1262s  rate 396 terms/s
+term 599999 = 9117101371  elapsed 1929s  rate 311 terms/s
+term 699999 = 10311156401  elapsed 2679s  rate 261 terms/s
+term 799999 = 20550402751  elapsed 3509s  rate 228 terms/s
+term 899999 = 22058019899  elapsed 4356s  rate 207 terms/s
+term 999999 = 23403308398  elapsed 5373s  rate 186 terms/s
+DONE K=1000000 a_999999=23403308398 elapsed 5373s
