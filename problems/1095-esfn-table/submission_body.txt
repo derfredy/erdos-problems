@@ -1,0 +1,18 @@
+Erdos #1095 - g(k) is the smallest n > k+1 such that every prime factor of C(n,k) exceeds k. "Estimate g(k)" is open; OEIS A003458 publishes exact values for k = 1..41 only, and the only site attempt (Colby J, 2026-12-15) is an exposition of Yang's upper bound g(k) < lcm(1..k) with no computed values. The extension beyond k = 41 is therefore novel exact data.
+
+New exact values of g(k) for all k = 42..70, one deterministic C99 solver (zero dependencies) plus an independent stdlib-Python reviewer written blind from the claim:
+
+(1) Anchor gate (fail-fast, run1095.sh): the solver reproduces all 41 published OEIS A003458 terms (k=1..41, largest 3017321) BEFORE any sweep runs - ANCHOR PASS 41/41 (anchor.log).
+
+(2) Full table k=42..70 (results/g_table.txt): g(42)=96622, g(43)=24041599, ..., g(60)=93851196, g(61)=2237874623, g(62)=254322494, ..., g(70)=549177974. Method: Kummer's theorem - p | C(n,k) iff adding k+(n-k) in base p produces a carry; g(k) = least n>k+1 with no carry for any prime p <= k. Sweep wall-clock: minutes on a 16-core container, under the 3.5 h contract cap (run1095.log).
+
+(3) Independent verification (checks/reviewer/reviewer.py): Lucas' theorem route (p | C(n,k) iff some base-p digit of k exceeds that of n), different theorem, different code path, written blind from the claim. PASS on the 41-term anchor + edge cases + witness/minimality re-derivation for the probe table k=42..50 (reviewer.log); a full-table witness + minimality re-derivation for all 29 pairs was launched at packaging time and its log (reviewer-table.log) is appended to this package as soon as it completes.
+
+Note on k=61: the default search bound 2*10^9 returned NOTFOUND; the rerun at 2*10^10 located g(61)=2237874623 in 15.2 s (run1095-k61.log) - the value sits just above the original bound, which is why the first sweep missed it.
+
+Claim type: PARTIAL - new exact finite values beyond the published OEIS/site frontier. The estimation/asymptotic question itself remains open; we add data, not theory.
+
+Code + results + run logs + reviewer: <TREE>
+Reproduction: sh run1095.sh (anchor gate + sweep), or: gcc -O2 -o g1095 solver/g1095.c && ./g1095 sweep --from 42 --to 70 --cap 3.5 --nmax 20000000000 --outdir results.
+
+AI disclosure: solver and reviewer written by Claude (Hermes agent session) from the problem definition; runs executed on the submitter's own infrastructure.
