@@ -1,0 +1,9 @@
+k=2: 1 prime pairs
+k=3: 6 prime pairs
+k=4: 19 prime pairs
+k=5: 79 prime pairs
+k=6: 252 prime pairs
+k=7: 794 prime pairs
+TOTAL k=2..7: 1151 (published anchor: 1151)
+k=2..11: 148292 pairs, mismatches=0
+PWNs k=2..11: 77 (t=0: 55, t>=1: 22) — published anchors: 55 / 22

@@ -1,0 +1,51 @@
+# Erdős Problem #470 — Exhaustive verification of the multi-band PWN criterion for k = 12, 13, 14
+
+## Claim
+
+The multi-band primitive-weird-number criterion of Theorem 4 (Kawane 2026, "Erdős Problem 470 Odd Weird and Multi-Band PWN Bounds", v2, Zenodo DOI 10.5281/zenodo.24954485)
+
+> For k ≥ 2, M = 2^(k+1), C = 2^(k+2) = 2M, primes p = C − a, q = C + b with odd a > b ≥ 1, s = (a − b − 4)/2 ≥ 0, a < M, R = ab + a − b − 1 = (a−1)(b+1) = 2tM + r (0 ≤ r < 2M), j = s + t: whenever j + 1 < M, n = 2^k·p·q is a primitive weird number **iff** j·b ≤ r < M − (j+1)·a.
+
+holds for **every** prime pair in the theorem domain for k = 12, 13, 14 — verified exhaustively against an independent brute-force checker:
+
+| k | prime pairs | PWN witnesses | t=0 | t≥1 | mismatches |
+|---|---|---|---|---|---|
+| 12 | 362,601 | 46 | 24 | 22 | 0 |
+| 13 | 1,267,972 | 160 | 119 | 41 | 0 |
+| 14 | 4,485,081 | 318 | 264 | 54 | 0 |
+| **total** | **6,115,654** | **524** | 407 | 117 | **0** |
+
+This extends the previously published verification range of the criterion (independent enumeration for k ≤ 11; algebraic checks for k = 2..10 plus 39,978 adversarial a+b > M samples for k = 11..14) to a full exhaustive prime-pair sweep for k = 12..14.
+
+## Independent brute-force checker (no reliance on the theorem)
+
+For each domain prime pair (p = C−a, q = C+b), `verify470.py` decides PWN-ness from first principles:
+
+1. **Abundance**: σ(n) > 2n with σ(n) = (2^(k+1)−1)(p+1)(q+1), n = 2^k·p·q.
+2. **Non-pseudoperfectness**: δ(n) = σ(n) − 2n is NOT representable as w + u·p + v·q with w, u, v ∈ [0, M−1]. (Subsets of the proper divisors {2^i}, {2^i·p}, {2^i·q} generate exactly these sums; every subset containing a 2^i·p·q term exceeds δ(n) since p·q > δ(n), so the complement trick reduces pseudoperfectness to representability of δ(n).) The check loops u and solves the v-window in O(1) per u, with early break — O(j) average per pair.
+3. **Primitivity**: the three maximal proper divisors 2^k·p, 2^k·q, 2^(k−1)·p·q are all deficient (2m − σ(m) > 0); deficiency is monotone under division, so no proper divisor is abundant, hence none is weird.
+4. **Primality**: deterministic Miller–Rabin (bases 2..37, exact for n < 3.3·10^24).
+
+A pair is a PWN witness iff (1)∧(2)∧(3); the criterion verdict j·b ≤ r < M − (j+1)·a is compared against it for every pair.
+
+## Anchor reproduction (validation of this checker against published data)
+
+Before running k = 12..14, the same checker reproduces every published count of the v2 preprint exactly (see `reproduction_anchors.txt`):
+
+- k = 2..7: **1,151** prime pairs (published: 1,151) ✓
+- k = 2..11: **148,292** prime pairs, **0** mismatches; **77** PWN witnesses split **55** (t=0) + **22** (t≥1) (published: 55 / 22) ✓
+
+## Replay
+
+Pure Python 3, standard library only (no dependencies). One core, ~90 s total for k = 12..14:
+
+```
+python3 verify470.py run 12 14     # exhaustive k=12..14
+python3 verify470.py smoke         # anchor reproduction k=2..11
+```
+
+`results_k12_14.json` contains the per-k totals above.
+
+## Scope note
+
+This submission verifies the criterion exhaustively for k = 12..14; it does not claim resolution of Erdős Problem #470 (odd weird existence / infinitude of primitive weird numbers remain open). The 524 witnesses for k = 12..14 are new explicit PWN records beyond the previously enumerated range.
