@@ -1,0 +1,17 @@
+Erdos #938 - are there only finitely many 3-term arithmetic progressions among CONSECUTIVE powerful numbers (A001694)? Open. Friedrich Eibl's submission (rbk3h7, VERIFIED) proves counting bounds O(X^{9/20}) for all progressions and O(X^{2/5}) for reduced ones; the site reviewer's own independent enumeration to 10^14 found the same 18 progressions and explicitly left "The progressions above 10^14 by an independent route" UNCHECKED.
+
+This submission closes exactly that unchecked item with exhaustive finite data:
+
+- Anchor X=10^14: 18 progressions - reproduces the published frontier and the reviewer's independent count term-by-term (FNV-1a-64 fingerprint 7f260e9d8e5126ec over the progression lines).
+- Extension X=10^17: 62 progressions (fingerprint 547837b86f5ca7a0), over 686,552,743 powerful numbers (824,969,593 generated candidates).
+- Extension X=10^18: 152 progressions (fingerprint 3ab183772e34dbd9), over 2,171,766,332 powerful numbers (2,609,927,745 generated candidates).
+
+Every reported progression is re-validated by an independent stdlib-Python reviewer written blind from the claim (powerfulness by trial division by all primes <= 10^6 plus a perfect-square test on the residual; AP condition on consecutive triples). Full re-derivation at 10^14 and validation at 10^17/10^18 all PASS, including a second-machine re-run on 2026-12-26 (logs/verify938-local-rerun.txt).
+
+Method: n powerful <=> n = a^2*b^3; generate all a^2*b^3 <= X, radix-sort, deduplicate, scan consecutive triples for the AP condition. Deterministic C99, zero dependencies, single-threaded; the full pipeline (anchor gate + reviewer + both extensions) ran in ~3.5 min on a 16-core container (run938.log).
+
+Claim type: PARTIAL - new exact finite counts beyond the published 10^14 frontier, closing the reviewer's stated unchecked item. The finiteness question itself remains open; our data is consistent with Eibl's bounds but proves nothing new about them.
+
+Code + results + run log + reviewer: <TREE>
+Reproduction: sh run938.sh (anchor gate + reviewer + extensions) or: gcc -O2 -o pow3ap solver/pow3ap.c && ./pow3ap 1000000000000000000
+AI disclosure: solver and reviewer written by Claude (Hermes agent session) from the problem definition; runs executed on the submitter's own infrastructure.

@@ -1,0 +1,13 @@
+# verify938.py local re-run — 2026-12-26T17:32:39Z — host Hermes (x86_64, Python 3.14.9)
+
+## anchor mode (re-derivación completa Python hasta 1e14):
+PASS anchor: 18 progresiones <= 1e14 reproducidas de forma independiente
+rc=0
+
+## check mode ext-1e17:
+PASS check: 62 progresiones, todas PA válidas con términos powerful
+rc=0
+
+## check mode ext-1e18:
+PASS check: 152 progresiones, todas PA válidas con términos powerful
+rc=0

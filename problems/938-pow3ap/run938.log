@@ -1,0 +1,6 @@
+[run] 2026-12-26T13:33:46Z start
+[run] ancla OK (18 progresiones <= 1e14)
+PASS anchor: 18 progresiones <= 1e14 reproducidas de forma independiente
+PASS check: 62 progresiones, todas PA válidas con términos powerful
+PASS check: 152 progresiones, todas PA válidas con términos powerful
+[run] 2026-12-26T13:37:07Z ALL-DONE
