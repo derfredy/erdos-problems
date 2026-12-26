@@ -1,0 +1,43 @@
+anchor: recomputing g(k) for k=1..41 vs OEIS A003458
+k= 1  computed=3          oeis=3          OK
+k= 2  computed=6          oeis=6          OK
+k= 3  computed=7          oeis=7          OK
+k= 4  computed=7          oeis=7          OK
+k= 5  computed=23         oeis=23         OK
+k= 6  computed=62         oeis=62         OK
+k= 7  computed=143        oeis=143        OK
+k= 8  computed=44         oeis=44         OK
+k= 9  computed=159        oeis=159        OK
+k=10  computed=46         oeis=46         OK
+k=11  computed=47         oeis=47         OK
+k=12  computed=174        oeis=174        OK
+k=13  computed=2239       oeis=2239       OK
+k=14  computed=239        oeis=239        OK
+k=15  computed=719        oeis=719        OK
+k=16  computed=241        oeis=241        OK
+k=17  computed=5849       oeis=5849       OK
+k=18  computed=2098       oeis=2098       OK
+k=19  computed=2099       oeis=2099       OK
+k=20  computed=43196      oeis=43196      OK
+k=21  computed=14871      oeis=14871      OK
+k=22  computed=19574      oeis=19574      OK
+k=23  computed=35423      oeis=35423      OK
+k=24  computed=193049     oeis=193049     OK
+k=25  computed=2105       oeis=2105       OK
+k=26  computed=36287      oeis=36287      OK
+k=27  computed=1119       oeis=1119       OK
+k=28  computed=284        oeis=284        OK
+k=29  computed=240479     oeis=240479     OK
+k=30  computed=58782      oeis=58782      OK
+k=31  computed=341087     oeis=341087     OK
+k=32  computed=371942     oeis=371942     OK
+k=33  computed=6459       oeis=6459       OK
+k=34  computed=69614      oeis=69614      OK
+k=35  computed=37619      oeis=37619      OK
+k=36  computed=152188     oeis=152188     OK
+k=37  computed=152189     oeis=152189     OK
+k=38  computed=487343     oeis=487343     OK
+k=39  computed=767919     oeis=767919     OK
+k=40  computed=85741      oeis=85741      OK
+k=41  computed=3017321    oeis=3017321    OK
+ANCHOR PASS 41/41

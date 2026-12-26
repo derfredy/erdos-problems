@@ -28,7 +28,10 @@ data/
 # EXCECIÓN: transcripts del paquete #938 (run log + reviewer re-run) — evidencia del envío
 !problems/938-pow3ap/run938.log
 !problems/938-pow3ap/logs/*.log
+# EXCECIÓN: transcripts del paquete #1095 (anchor + sweep + reviewer logs) — evidencia del envío
+!problems/1095-esfn-table/*.log
 # EXCECIÓN: progress.log del paquete #1107 — evidencia del envío
 !problems/1107-sums-rfull/results/progress.log
 # Binarios compilados — reproducibles desde los .c del paquete, no se versionan
 problems/1107-sums-rfull/sumfull1107
+problems/1095-esfn-table/g1095

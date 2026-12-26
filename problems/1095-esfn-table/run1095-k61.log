@@ -1,0 +1,3 @@
+sweep: k=61..61 nmax=20000000000 cap=3.50h stopfile=/tmp/STOP_1095 (resumed 28 k)
+k=61  g=2237874623  (15.2s)
+DONE_1095 (k=61..61 complete)
