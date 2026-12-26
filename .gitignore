@@ -23,5 +23,12 @@ data/
 !problems/1191-rho-ladder/logs/*.log
 # EXCEPCIÓN: transcripts de evidencia del paquete #672 — ídem (pedidos por el revisor de gjjb3t)
 !problems/672-ap-powers/logs/*.log
-# EXCEPCIÓN: follow-up 1e9 del paquete #672 (tick 2026-12-24, engine+checker logs)
+# EXCECIÓN: follow-up 1e9 del paquete #672 (tick 2026-12-24, engine+checker logs)
 !problems/672-ap-powers/logs/1e9/*.log
+# EXCECIÓN: transcripts del paquete #938 (run log + reviewer re-run) — evidencia del envío
+!problems/938-pow3ap/run938.log
+!problems/938-pow3ap/logs/*.log
+# EXCECIÓN: progress.log del paquete #1107 — evidencia del envío
+!problems/1107-sums-rfull/results/progress.log
+# Binarios compilados — reproducibles desde los .c del paquete, no se versionan
+problems/1107-sums-rfull/sumfull1107

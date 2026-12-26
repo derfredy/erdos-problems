@@ -1,0 +1,16 @@
+Erdos #1107 - integers <= N that are NOT a sum of at most r+1 r-full numbers (r-full: every prime exponent >= r; 1 is vacuously r-full and counted as a coin). Open for every r.
+
+New exact finite data in three parts, one deterministic C solver (bounded-cardinality bitset DP, race-free dual bitsets, gcc -O2):
+
+(1) Byte-exact reproduction of the site working report (report/1107): all six published SHA-256 bitset fingerprints, per-layer counts and the full 45-number exception list for r=3, N=10^7 reproduce exactly (r=3..8, N=10^7/10^8). A large-N heap-metadata bug in the first version was found, fixed and documented in VERIFICATION.md.
+
+(2) Independent verification of submission pt3yxf (backlands420) at its full stated bound 4*10^10 - the stretch the site reviewer explicitly did not rerun ("The stretches from our bounds up to 4*10^10 rest on your program"). Our counts and largest misses match pt3yxf exactly: r=7: 274,426 / 41,892,928; r=8: 1,887,714 / 240,831,313; r=9: 13,078,977 / 1,916,236,298; r=10: 82,882,032 / 11,751,393,370.
+
+(3) Extension of the r=11/12 census from 3*10^10 (uhjxux, 2026-12-26) to 4*10^10: r=11: 655,017,082 misses, largest 39,977,391,783; r=12: 4,132,688,048 misses, largest 39,999,999,718. Strictly-consistent supersets of the uhjxux 3*10^10 checkpoints.
+
+Claim type: PARTIAL - exact finite counts; the conjecture remains open for every r. No interval-closure argument is claimed (uhjxux covers that route); our contribution is the independent exhaustive computation.
+
+Code + results + run log: <TREE>
+Reproduction: gcc -O2 -march=native -o sumfull1107 sumfull1107.c -lm && ./sumfull1107 <r> 40000000000 --one=1 (full r=7..12 sweep at 4*10^10: ~55 min wall-clock on a 16-core container, 4 parallel jobs per batch).
+
+AI disclosure: solver written by Claude (Hermes agent session) from the problem definition; all runs executed on the submitter's own infrastructure.
