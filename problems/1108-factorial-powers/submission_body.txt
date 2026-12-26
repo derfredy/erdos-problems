@@ -1,0 +1,12 @@
+Erdos #1108 - perfect powers (a^b, b>=2) that are subset-sums of distinct factorials; A = {sum of n! over a finite S subset of N, 0! included}. Open question: does A contain only finitely many k-th powers / powerful numbers?
+
+New exact finite data: EXHAUSTIVE enumeration of all 2^31 subset-sums of {0!,...,30!} testing each for perfect-power-ness (deterministic C solver, no heuristics; pass A = full DFS + u128 integer square root, pass B = exact greedy subset-sum test for every a^b <= S(30), b>=3, all exponents up to 2^b > S(30)).
+
+Result: exactly 21 perfect powers, identical term-by-term to OEIS A051761 (keyword "more" = not proven complete; published frontier N=15, max term 1401602635449). NO new perfect power exists below S(30) = 274410818470142134209703780940314 (~2.74e32). This extends the verified range of A051761 from 15! to 30!, far beyond the published frontier. Full witness list (factorial subset per term) attached; e.g. 1401602635449 = 0!+2!+3!+7!+8!+9!+10!+11!+12!+13!+14!+15! = 1183893^2.
+
+Cross-validation: the solver reproduces A051761 (21/21) and A025494 (squares, 16/16) exactly at the N=15 smoke test; N=20/24/28 runs agree (21 terms, none new).
+
+Claim type: PARTIAL - exact finite exhaustive data extending the verified range of A051761 to N=30; the infinitude question itself remains open (data consistent with "finitely many" but not a proof). Powerful numbers (A115645) require factoring each subset-sum, feasible exhaustively only to N<=15 - left for future work.
+
+Code + results + run log: <TREE>
+Reproduction: gcc -O2 -fopenmp -o fp factorial_powers-v0.1.0.c -lm && ./fp 30 --jobs 24 (~8 min on 24 cores).
