@@ -1,0 +1,30 @@
+Verification / reconstruction submission — claim: PARTIAL. No new bound is claimed.
+
+Completes the independent reconstruction of R. R. Kawane's k = 7 witness set for
+Erdos Problem #64 (power-of-two cycles, minimum degree 3), from the archive "On the
+number of vertices of power-of-two cycles in the positive integers" (Zenodo DOI
+10.5281/zenodo.25365292). It builds on our already-VERIFIED submission v7a2pw
+(22 Dec 2026), which ran Kawane's orbit verifier on all five witnesses and his
+clean-room C99 BFS/quotient verifier on the two bound-carrying witnesses.
+
+The three remaining uniform-H15 witnesses had only the orbit verifier. We ran the
+clean-room C99 verifier (blind block discovery + exact per-block DFS + all-vertex
+zero-symmetry quotient BFS) independently on all three on 27 Dec 2026:
+
+  S313_uniform_H15  n = 19,164,990  PASS  (quotient girth 30; 0 cycles of length 4/8/16/32/64/128)
+  S401_uniform_H15  n = 20,150,250  PASS  (quotient girth 30; 0 forbidden cycles)
+  S593_uniform_H15  n = 65,164,770  PASS  (quotient girth 32; 0 forbidden cycles)
+
+Each witness: connected, 3-regular, every quotient block a verified 3-port cut, hostile
+tamper controls caught 2/2, verdict ALL INDEPENDENT CHECKS PASSED. The independent
+reconstruction of the k = 7 witness set is now complete on 5/5 witnesses.
+
+No new bound: f(7) <= 18,513,950 (cubic) and f_{delta>=3}(7) <= 18,509,881
+(minimum degree >= 3) remain Kawane's, carried by the two smallest witnesses; the three
+verified here are at larger orders and do not improve them. This submission verifies the
+compiled witnesses end-to-end and adds no theorem.
+
+Write-up, SHA-256 receipts and run logs:
+https://github.com/derfredy/erdos-problems/tree/main/problems/64-power2-cycles
+
+Submitted by DerFredy (l13ndr3@gmail.com). AI-assisted work under human supervision.

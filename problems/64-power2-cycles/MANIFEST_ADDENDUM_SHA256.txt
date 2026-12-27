@@ -1,0 +1,28 @@
+# MANIFEST_ADDENDUM_SHA256.txt — Erdős #64 (k=7) ADDENDUM: r3-witnesses completion
+# Repo: derfredy/erdos-problems, folder problems/64-power2-cycles/
+# Generated 2026-12-27 (UTC). Verify the package files with:
+#   cd problems/64-power2-cycles && sha256sum -c MANIFEST_ADDENDUM_SHA256.txt
+# (comment lines are ignored by sha256sum).
+
+# --- Package files (this addendum) ---
+bbcd3e23fc636ab8db28bd10c39e79fdd2c20b8685e563ef9242df1d9e3ba8b0  ADDENDUM_r3-witnesses.md
+5d3afee714ef638a3122598aad501d9f3e0a2a11465089cf8d006591dc701cde  submission_body.txt
+2703e048397c15904c516bb0a4171bd3cf44d167a506c1a3ae7833867996470e  logs/run_remaining3_2026-12-27.log
+74ab3e44226aa323e029132604ba810803607c07adbd61d489354297ccab200c  logs/results_remaining3_2026-12-27.jsonl
+fb17d36f741f9f120a5a6e59b10438e757d680df9730152bebfe6bd1c2722ee3  witnesses_k7_sextet/witness_k7_S313_uniform_H15_n19164990.json
+28646356a72fb823ad4374bdfded61f817c830ea3e92d81416f2898e918129d1  witnesses_k7_sextet/witness_k7_S401_uniform_H15_n20150250.json
+ea6e3c5f00218b402ad77b1c205fcd95babce820ac5d28bd9d5413ecf35dc11a  witnesses_k7_sextet/witness_k7_S593_uniform_H15_n65164770.json
+
+# ---------------------------------------------------------------------------
+# Upstream artifacts pinned by this addendum (reference section — not part of
+# this package; values re-verified against manifest_v4_verified.json on 27-dic).
+# ---------------------------------------------------------------------------
+#
+#   741a26c33cbdb519d46de236fd8394803892d2c4c9f13656edc4efd52a83e853  manifest_v4_verified.json  (Kawane v4 manifest, verified)
+#   D178E761B7C235BFD4AE0873B85EE82C6303D4DD347F9AB6DE06ECE5E6D8CE1D  scripts/k7_sextet_verify.py  (Instrument A orbit verifier)
+#
+# Canonical edge streams fed to Instrument B (NOT published; 484-1726 MB;
+# regenerate per README_VERIFY.md section 3):
+#   FFC3798E6645254EBF47298F2882FEB598FAEAA2BFD6BBF2877934C38A3C18F4  S313_uniform_H15 n=19164990.edges  (484,121,400 bytes)
+#   E03D980C2B1361B2C9EBF77477EDB6425773B40039DF63AB830EC812808B60A2  S401_uniform_H15 n=20150250.edges  (510,723,420 bytes)
+#   DF4267262B1C8112C1C3C7EF62DB87B8ECA7F499268EC167902BC3B726D81CB1  S593_uniform_H15 n=65164770.edges  (1,726,115,460 bytes)
