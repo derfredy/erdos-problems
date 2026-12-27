@@ -1,0 +1,12 @@
+Donahue λ=0.580518412000: B² ∈ [6.276690158911733, 6.276690158911733]
+  claimed B ∈ (2.505332345001703, 2.505332345001704)  -> PASS
+  strict bound B < 2.505332346 (10^-9 grid): PASS
+  control: bound 2.505332345 rejected (B above it): PASS
+  control: λ+1e-9 falls outside claimed interval: PASS
+
+Lewis   λ=0.580518528100: B² ∈ [6.276687850673111, 6.276687850673111]
+  claimed B ∈ (2.505331884336506, 2.505331884336507)  -> PASS
+  note check: rounded 2.5053318843 below B: PASS
+  ordering: Lewis B < Donahue B (stronger bound): PASS
+
+RESULT: ALL CHECKS PASS

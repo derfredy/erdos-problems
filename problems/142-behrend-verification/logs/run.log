@@ -1,0 +1,13 @@
+=== START Tue Dec 22 18:16:45 UTC 2026 ===
+checksums OK
+--- verify.py (witness n=49152 + controls) ---
+verify.py exit=0
+--- verify_independent.py ---
+verify_independent.py exit=0
+--- correction/replay.py ---
+correction/replay.py exit=0
+--- checks/test_lean_core.py ---
+test_lean_core.py exit=0
+--- threshold_check.py (nuestro replay exacto de umbrales) ---
+threshold_check.py exit=0
+=== DONE Tue Dec 22 18:26:12 UTC 2026 ===

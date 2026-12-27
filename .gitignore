@@ -32,6 +32,8 @@ data/
 !problems/1095-esfn-table/*.log
 # EXCECIÓN: progress.log del paquete #1107 — evidencia del envío
 !problems/1107-sums-rfull/results/progress.log
+# EXCEPCIÓN: transcripts del paquete #142 (replay Donahue + re-run determinismo) — evidencia del envío
+!problems/142-behrend-verification/logs/*.log
 # Binarios compilados — reproducibles desde los .c del paquete, no se versionan
 problems/1107-sums-rfull/sumfull1107
 problems/1095-esfn-table/g1095

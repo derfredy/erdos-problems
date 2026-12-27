@@ -1,0 +1,25 @@
+  normalized negative requirement (exact) = 336767151852445756757705296289160618412723605877758481050157668761/9775891304277329089250933608740894868719941471487004284653257359360000
+PASS (83.22s) — Zero-Float Signed One-Sided + Decoupled Sigma-Asymmetric Certificate Verified!
+  n = 49152, j0 = 18116, j1 = 20702, pieces = 21, step = 21, q = 441
+  kappa = 17/2500 (0.006800), d0 = 21/10000 (0.002100)
+  lambda = 145129603/250000000 = 0.580518412000  (aux = 36282401/62500000)
+  floor(10^12 G_hat(T)) = 580518420292
+  min mark ratio G_hat(t_k)/(lam*H(t_k)) = 1.000000011636
+  boundary jump Delta_H = H(0+) - W(1/(2B)) = 0.00003025 <= 0.00004000
+  max H'(t) = 0.008286 <= 0.015625 (1/64)
+  continuum S-proxy breakpoints = 1341, res_S_exact <= 0.00003694
+  eps_pos_needed = 0.00003181 <= 0.00003500
+  eps_neg_needed = 0.00003445 <= 0.00003500
+  c_chi_needed   = 0.22284164 <= 0.22300000
+  Binary threshold < 2.505332346  (truncated at 12 places = 2.505332345001)
+  Natural threshold < 2.085825997  (truncated at 12 places = 2.085825996313)
+  witness_sha256 = 5759f1453123bee3ad97d8fb853ca32e5cff41d6d4b552c27006222d0c277448
+
+=== RUNNING 6 ADVERSARIAL NEGATIVE CONTROLS ===
+  [REJECTED OK] Control 1: unreachable lambda (+1e-7) -> marks G_hat(t_k) >= lam*H(t_k) failed
+  [REJECTED OK] Control 2: witness node tamper (+10^13 at idx 10000) -> fixedpoint R_B^* W >= aux*W failed
+  [REJECTED OK] Control 3: invalid affine slope (b0 - 0.01) -> affine slope failed at cell 6313
+  [REJECTED OK] Control 4: violated signed eps_pos (1e-5) -> signed eps_pos bound failed
+  [REJECTED OK] Control 5: chi=0.20 violates the H range -> 3/20 <= H <= 1
+  [REJECTED OK] Control 6: invalid negative d0 (-0.001) -> d0 range & 4*d0 < 1/8
+ALL 6/6 ADVERSARIAL NEGATIVE CONTROLS REJECTED AS REQUIRED.

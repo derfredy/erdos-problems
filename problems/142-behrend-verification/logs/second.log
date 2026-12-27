@@ -1,0 +1,17 @@
+  normalized negative requirement (exact) = 336767151852445756757705296289160618412723605877758481050157668761/9775891304277329089250933608740894868719941471487004284653257359360000
+BLIND INDEPENDENT PASS (15.09s) — Zero-Shared-Code, Zero-`math`, Zero-Float Verification!
+  witness_sha256         = 5759f1453123bee3ad97d8fb853ca32e5cff41d6d4b552c27006222d0c277448
+  boundary Delta_H       = 0.00003025 <= 0.00004000
+  ordinary nodes checked = 45,279 (min slack = 6.246e-15)
+  S-proxy breakpoints    = 1,341 (rho_S = 0.00003694)
+  mark knots checked     = 22 (floor(10^12 G_hat(T)) = 580518420292)
+  Finite log tests passed for binary 2.505332346 and natural 2.085825997.
+
+=== RUNNING 6 BLIND INDEPENDENT NEGATIVE CONTROLS ===
+  [BLIND REJECTED OK] Control 1: tamper witness node w_ord[20000] += 10^12 -> BLIND VERIFICATION FAILED: cellwise Lip <= 1.08
+  [BLIND REJECTED OK] Control 2: unreachable lambda (+1e-7) -> BLIND VERIFICATION FAILED: ordinary fixedpoint failed at node i=0
+  [BLIND REJECTED OK] Control 3: violated eps_pos (1e-5) -> BLIND VERIFICATION FAILED: blind eps_pos failed
+  [BLIND REJECTED OK] Control 4: violated eps_neg (1e-5) -> BLIND VERIFICATION FAILED: blind eps_neg failed
+  [BLIND REJECTED OK] Control 5: violated c_chi (0.20) -> BLIND VERIFICATION FAILED: blind c_chi failed
+  [BLIND REJECTED OK] Control 6: unreachable aux (+1e-7) -> BLIND VERIFICATION FAILED: ordinary fixedpoint failed at node i=0
+ALL 6/6 BLIND INDEPENDENT NEGATIVE CONTROLS REJECTED AS REQUIRED.

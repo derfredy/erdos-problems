@@ -1,0 +1,29 @@
+Verification submission — claim: PARTIAL. No new bound is claimed.
+
+The site's note of 16 December 2026 on this problem states that Gu's 2.505333822 and Kawane's
+2.505332492 "both have their headline values replayed by our own exact evaluator", while
+"A. S. Donahue's 2.505332346 (16 December), which builds on Kawane's construction, we have
+not checked." Lewis's tower-interpolation constant 2.505331884337 — the lowest certified
+constant on the public record, cited in Donahue's comparison table — has not been replayed by
+anyone. This submission fills both gaps.
+
+1) Exact-rational threshold verification (independent implementation; no floating point
+   enters any decision). For λ = 145129603/250000000 (Donahue, signed asymmetric
+   construction, v1.0.2 + correction 2026-12-20) and λ = 5805185281/10^10 (Lewis, tower
+   interpolation), B(λ) = sqrt(8·log2(1/λ)) lies rigorously inside the claimed open
+   intervals (2.505332345001703, 2.505332345001704) and (2.505331884336506,
+   2.505331884336507) respectively. Four discriminating controls pass: λ+1e-9 falls outside
+   the claimed interval; the grid step below (2.505332345) is rejected as a strict upper
+   bound; the rounded Lewis value 2.5053318843 lies below B; Lewis B < Donahue B.
+
+2) Full replay of Donahue's verification pipeline at pinned commit 98925d2 (his programs;
+   reproduction, not independent verification): checksums verified; verify.py (witness
+   n=49152) with 6/6 adversarial negative controls rejected; verify_independent.py
+   (zero-shared-code, zero-float) with 6/6 blind controls rejected; correction/replay.py
+   agrees on the 330-digit exact rational; lean-core tests OK. Run in an isolated container
+   (Python 3.10.12) on 22 Dec 2026; determinism re-run on 27 Dec 2026 byte-identical.
+
+Code, transcripts and witness dump:
+https://github.com/derfredy/erdos-problems/tree/main/problems/142-behrend-verification
+
+Submitted by DerFredy (l13ndr3@gmail.com). AI-assisted work under human supervision.
