@@ -1,0 +1,9 @@
+Extending the published table of r(x) — the smallest even integer that does NOT appear among the first x prime gaps — from x=10^7 to x=10^8 and x=10^9.
+
+Result (exact, computed): r(10^8) = 264, r(10^9) = 334. Full table: r(10^3)=36, r(10^4)=66, r(10^5)=102, r(10^6)=156, r(10^7)=200, r(10^8)=264, r(10^9)=334. The five smaller values reproduce exactly the table of submission fuvxxj (VERIFIED); this submission extends it by two more orders of magnitude.
+
+Method: segmented prime sieve (numpy, single core) up to 24,229,614,316 (Dusart bound for the 10^9-th prime), exact enumeration of 1,000,764,109 consecutive prime gaps, incremental marking with a checkpoint at every power of 10; total wall time 167 s, ~200 MB RAM.
+
+Independent verification: a separate pure-Python (stdlib only, no numpy) reviewer program reproduces r(10^3)=36, r(10^4)=66, r(10^5)=102, matching both the published table and the segmented solver (CROSS_CHECK PASS). Solver and reviewer code, results JSON and SHA256 manifest are in the linked repo folder.
+
+Note on the problem question: r(x) is strictly increasing at every power of 10 computed (36 < 66 < 102 < 156 < 200 < 264 < 334), consistent with — but not a proof of — divergence of a(n) in OEIS A390769. No extrapolation is claimed.

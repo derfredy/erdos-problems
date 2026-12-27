@@ -1,0 +1,27 @@
+{
+ "problem": 853,
+ "oeis": "A390769",
+ "target_X": 1000000000,
+ "bound_primes": 24229614316,
+ "segments": 1141,
+ "gaps_total": 1000764109,
+ "wall_s": 166.8,
+ "table": {
+  "1000": 36,
+  "10000": 66,
+  "100000": 102,
+  "1000000": 156,
+  "10000000": 200,
+  "100000000": 264,
+  "1000000000": 334
+ },
+ "frontier_ref": {
+  "1000": 36,
+  "10000": 66,
+  "100000": 102,
+  "1000000": 156,
+  "10000000": 200,
+  "source": "thealex9817 submission fuvxxj VERIFIED 2026-12-24"
+ },
+ "note": "r(X) = menor par no presente entre las primeras X brechas primarias; criba segmentada, 1 core"
+}
