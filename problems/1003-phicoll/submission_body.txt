@@ -1,0 +1,7 @@
+Complete enumeration of all n <= 10^9 with phi(n) = phi(n+1): 651 solutions (exact table).
+
+Method: numpy totient sieve, O(N log log N), fully reproducible (1003-phicoll.py in the linked repo; ~3 min, ~4 GB, deterministic). Sanity anchor: the known small solutions 1, 5186, 5187, 525986, 7378371 are all present. Density growth across nested runs: 142 solutions up to 10^7, 306 up to 10^8, 651 up to 10^9.
+
+This is a COMPLETE list (all residue/omega families), which is a different scope from the restricted-family searches in earlier submissions (e.g. omega(O)=4, 5 not dividing O). There is no dedicated OEIS sequence for "n such that phi(n)=phi(n+1)".
+
+Claim: PARTIAL — an exact, verified enumeration, not a resolution of the open question (whether there are infinitely many such n). Full ordered list, solver and run log are in the linked repo.
