@@ -1,0 +1,54 @@
+k= 1 lucas=3          oeis=3          OK
+k= 2 lucas=6          oeis=6          OK
+k= 3 lucas=7          oeis=7          OK
+k= 4 lucas=7          oeis=7          OK
+k= 5 lucas=23         oeis=23         OK
+k= 6 lucas=62         oeis=62         OK
+k= 7 lucas=143        oeis=143        OK
+k= 8 lucas=44         oeis=44         OK
+k= 9 lucas=159        oeis=159        OK
+k=10 lucas=46         oeis=46         OK
+k=11 lucas=47         oeis=47         OK
+k=12 lucas=174        oeis=174        OK
+k=13 lucas=2239       oeis=2239       OK
+k=14 lucas=239        oeis=239        OK
+k=15 lucas=719        oeis=719        OK
+k=16 lucas=241        oeis=241        OK
+k=17 lucas=5849       oeis=5849       OK
+k=18 lucas=2098       oeis=2098       OK
+k=19 lucas=2099       oeis=2099       OK
+k=20 lucas=43196      oeis=43196      OK
+edge k=1: 3 vs 3 OK
+edge k=2: 6 vs 6 OK
+edge k=3: 7 vs 7 OK
+edge k=4: 7 vs 7 OK
+table k=42 g=96622: OK
+table k=43 g=24041599: OK
+table k=44 g=45043199: OK
+table k=45 g=9484095: OK
+table k=46 g=692222: OK
+table k=47 g=232906799: OK
+table k=48 g=45375224: OK
+table k=49 g=38074099: OK
+table k=50 g=4302206: OK
+table k=51 g=13927679: OK
+table k=52 g=366847: OK
+table k=53 g=79221239: OK
+table k=54 g=7638454: OK
+table k=55 g=53583095: OK
+table k=56 g=17868986: OK
+table k=57 g=34296443: OK
+table k=58 g=4703099: OK
+table k=59 g=108178559: OK
+table k=60 g=93851196: OK
+table k=62 g=254322494: OK
+table k=63 g=157776319: OK
+table k=64 g=266194499: OK
+table k=65 g=174133871: OK
+table k=66 g=25013442: OK
+table k=67 g=673750867: OK
+table k=68 g=643364693: OK
+table k=69 g=237484869: OK
+table k=70 g=549177974: OK
+table k=61 g=2237874623: OK
+REVIEWER PASS
