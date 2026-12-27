@@ -7,7 +7,7 @@ This submission gives the first exact values we are aware of, computed by exhaus
 
 Each value was computed twice with two INDEPENDENT implementations: an optimized exact minimax (memoization over edge-label bytes, a sound sealing cut - a player owning all n-1 edges at a vertex has Delta >= n-1 vs the opponent's Delta <= n-2, hence an immediate win - degree-greedy move ordering, root vertex symmetry) and a naive pure minimax with no cuts, symmetry or ordering. Both are exhaustive (node caps never hit; prod n=7 used 11,882,787 of a 150,000,000 cap; naive n=7 completed 146,955,873 nodes in 158 s). A deterministic verifier (in the package) checks: n=3 = Alice; prod-vs-naive agreement for every n; consistency with MaSp24 Prop. 9 (Star(3)=Alice forces Bob at 4 and 5, which holds); and the result schema. All checks pass.
 
-Code, both implementations, the verifier, the raw JSONL results and the full run log: <TREE>
+Code, both implementations, the verifier, the raw JSONL results and the full run log: https://github.com/derfredy/erdos-problems/tree/1ff49d4f5365fb1cdd8ccc9892be9e12801af9e4/problems/778-star-game
 Reproduction: python3 solver/star_game.py --from 3 --to 7 --json results.jsonl (~30 s), then solver/star_game_check.py and solver/star_verify.py as documented in the README. Stdlib Python only; runs executed on the submitter's own infrastructure.
 
 Claim type: PARTIAL - exact finite data (n = 3..7) for the degree game, to our knowledge the first; the general question stays open. An n=8 attempt exceeded our node budget (120M nodes, incomplete), so exact Star(8) remains open, and our data neither proves nor disproves anything about the asymptotic answer.
