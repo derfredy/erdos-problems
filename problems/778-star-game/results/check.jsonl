@@ -1,0 +1,4 @@
+{"n": 3, "winner": "Alice", "nodes": 6, "seconds": 0.0, "complete": true, "reason": ""}
+{"n": 4, "winner": "Bob", "nodes": 133, "seconds": 0.0, "complete": true, "reason": ""}
+{"n": 5, "winner": "Bob", "nodes": 2286, "seconds": 0.0, "complete": true, "reason": ""}
+{"n": 6, "winner": "Bob", "nodes": 316224, "seconds": 0.5, "complete": true, "reason": ""}

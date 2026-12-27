@@ -1,0 +1,15 @@
+Erdos #778, part iii (the maximum-degree game on K_n): Alice wins only if the red subgraph's maximum degree strictly exceeds the blue subgraph's; ties go to Bob. Who wins? Open. Prior art we could find: MaSp24 (arXiv:2410.18304) prove the Bob-winning orders have density >= 2/3 and that Alice winning at n implies Bob wins at n+1 and n+2 (Prop. 9; Lean erdos_778.variants.star_succ). The verified submissions on this problem concern the one-edge clique game (fcky4z, Dec 16), the biased 1:2 clique game (n3hup7/phfv2e, Oct 13 report), or structural results on the degree game (Perez-Valseca star_strong_iff; AfwAllah's m -> m+5 gap theorem, qpqjxx). We found no published exact small-n values for the degree game itself.
+
+This submission gives the first exact values we are aware of, computed by exhaustive game search:
+
+- Star(3) = Alice (Alice claims 2 of the 3 edges; they share a vertex, so Delta(red) = 2 > 1 = Delta(blue)).
+- Star(4) = Bob, Star(5) = Bob, Star(6) = Bob, Star(7) = Bob.
+
+Each value was computed twice with two INDEPENDENT implementations: an optimized exact minimax (memoization over edge-label bytes, a sound sealing cut - a player owning all n-1 edges at a vertex has Delta >= n-1 vs the opponent's Delta <= n-2, hence an immediate win - degree-greedy move ordering, root vertex symmetry) and a naive pure minimax with no cuts, symmetry or ordering. Both are exhaustive (node caps never hit; prod n=7 used 11,882,787 of a 150,000,000 cap; naive n=7 completed 146,955,873 nodes in 158 s). A deterministic verifier (in the package) checks: n=3 = Alice; prod-vs-naive agreement for every n; consistency with MaSp24 Prop. 9 (Star(3)=Alice forces Bob at 4 and 5, which holds); and the result schema. All checks pass.
+
+Code, both implementations, the verifier, the raw JSONL results and the full run log: <TREE>
+Reproduction: python3 solver/star_game.py --from 3 --to 7 --json results.jsonl (~30 s), then solver/star_game_check.py and solver/star_verify.py as documented in the README. Stdlib Python only; runs executed on the submitter's own infrastructure.
+
+Claim type: PARTIAL - exact finite data (n = 3..7) for the degree game, to our knowledge the first; the general question stays open. An n=8 attempt exceeded our node budget (120M nodes, incomplete), so exact Star(8) remains open, and our data neither proves nor disproves anything about the asymptotic answer.
+
+AI disclosure: solver, independent checker and verifier written by Claude (Hermes agent session) from the problem definition; all computations deterministic and exhaustive, no LLM in the computation path.
