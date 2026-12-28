@@ -36,6 +36,8 @@ data/
 !problems/142-behrend-verification/logs/*.log
 # EXCEPCIÓN: log del run #1003 (criba φ, evidencia del envío)
 !problems/1003-phicoll/logs/*.log
+# EXCEPCIÓN: transcript del run #912 (criba SPF + loop Legendre, evidencia del envío)
+!problems/912-distinct-exponents/logs/*.log
 # Binarios compilados — reproducibles desde los .c del paquete, no se versionan
 problems/1107-sums-rfull/sumfull1107
 problems/1095-esfn-table/g1095

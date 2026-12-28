@@ -1,0 +1,13 @@
+Extending the published OEIS table a(n) = number of distinct prime exponents in n! (A071626, b-file by D. A. Corneth, n=1..10^4) up to n=10^8.
+
+Result (exact, computed): the complete table of 100,000,000 consecutive values a(n), n=1..10^8 (1.38 GB, format "n a(n)"). Anchor values: a(10^4)=87, a(10^6)=723, a(10^7)=2087, a(10^8)=6169; maximum a(n)=6182 at n=99,746,260. The first 10,000 values reproduce the official OEIS b-file exactly (10000/10000 row-by-row match); this submission extends the published table by four orders of magnitude.
+
+Method: incremental Legendre exponent tracking — E[p] = e_p(n!) updated by the factorization of n at each step (smallest-prime-factor sieve, array('i'), ~400 MB at N=10^8); a(n) = number of distinct E values. O(N log log N), single core, checkpoint every 10^5 steps with resume and stop-file. Total wall time 642 s (sieve 31.7 s + main loop 610.5 s).
+
+Verification (three layers): (1) values for n<=10^4 match the official b-file b071626.txt exactly (diff, 10000/10000); (2) the incremental method is cross-checked against the direct Legendre formula for n=2..20000 (0 mismatches, solver912.py --verify); (3) a fresh independent re-run at N=2*10^5 is byte-identical to the corresponding prefix of the full run (determinism). Solver, logs and SHA-256 manifest are in the linked folder.
+
+Relation to known work: the site's November 2026 write-up (/day/912-why-the-ratio-is-2-56-not-2-50) and submission 7yvftt (thealex9817, claimed PARTIAL) computed h(n) at ten powers of ten up to 10^18 — sparse anchor points for asymptotic research. Our table is complete consecutive data for n<=10^8: no overlap with those points, complementary to them. Consistency check: a(n)/sqrt(n/log n) ~ 2.65 at n=10^8 vs their ratio ~ 2.62 at 10^9 (h=18,233) — smooth continuation; no new asymptotic claim is made.
+
+The full data file (1.38 GB) is not included in this repo due to size. SHA-256: 349333746c6f31d85880324c71eb654e2c3c5cc7726511f0f6951f65c12b907b. Regeneration command and verification steps: README_VERIFY.md in this folder (~11 min, one core, stdlib-only Python).
+
+AI disclosure: analysis, solver and packaging authored with the Hermes agent framework (Claude model); the solver is stdlib-only Python written for this run; the problem statement and the OEIS sequence are due to Erdős and D. A. Corneth respectively.

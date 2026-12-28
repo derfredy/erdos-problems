@@ -1,0 +1,16 @@
+[912] sieve N=100000000 (resume=0)...
+[912] sieve listo en 31.7s
+[912] loop principal n=1..100000000
+[912] COMPLETO n=1..100000000 en 610.5s -> a912.txt
+=== Verificación 2026-12-28 en contenedor .70 (16 CPU, uid 1000) ===
+$ solver912.py --verify 20000
+verify n=2..20000: OK (0 mismatch)
+
+$ solver912.py 200000 /tmp/a912_rerun.txt ... && cmp /tmp/a912_rerun.txt <(head -200000 a912.txt)
+RERUN: IDENTICO (determinismo OK)
+
+$ head -10000 a912.txt | diff - b071626.txt   # b-file oficial OEIS A071626 (D. A. Corneth, n=1..10000)
+CROSS-CHECK: MATCH EXACTO (10000/10000)
+
+$ wc -l a912.txt && head -1 a912.txt && tail -1 a912.txt
+100000000 a912.txt / 1 0 / 100000000 6169

@@ -1,0 +1,10 @@
+eaf43c177cf7f3e6982323505067452bfa56b47362569b833696739a2c84bd59  solver912.py
+4807c7308363c0cd0e9e1e8e292a1a166e50be426adc28da4c7b8840a196c859  submission_body.txt
+11cf49ce06d721c3521fbd9d783cfe3c2d752dc1f9f327d316cb5b64693c6f57  README_VERIFY.md
+cd7d2fbace834806def3c13f7985df7bd7e4fe81ae5643b573d45a658c5877af  logs/run_20261228.log
+88138a19175edbfa0fd5dcec931b420ee8080287b381f91ffed95fc3657eea1d  results/sample_912.txt
+
+# --- Referencias pinneadas (no son ficheros del paquete) ---
+# a912.txt (dato completo, 1.38 GB, en host de generación): 349333746c6f31d85880324c71eb654e2c3c5cc7726511f0f6951f65c12b907b
+# b-file oficial OEIS A071626 (https://oeis.org/A071626/b071626.txt, n=1..10000): 2e43fbbe23a95e1a263d42cd2dc3a93f4ad831427750f75bdcf13dbc8f620021
+# bundle verificación del sitio #912: https://github.com/pw/erdosproblemaday-verification/tree/main/912/cramer-at-1e18
